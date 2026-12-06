@@ -1,4 +1,9 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap");
+/* ============================================================
+   Majestic Fine Jewelry - styles added on top of the Confetti template
+   ============================================================ */
 
+/* Gold accent instead of Confetti's orange */
 #nav { border-bottom: solid 8px #c9a227; height: auto; min-height: 110px; }
 #title { color: #e8d48b; letter-spacing: 2px; }
 .button { background-color: #b8860b; color: #fff !important; }
@@ -9,6 +14,7 @@ a { color: #7a5a00; }
 
 #content { text-align: left; width: 650px; max-width: 95%; padding: 0; }
 
+/* ---------- product listing (from Confetti products page) ---------- */
 .product { border: solid #c9a227 1px; background: #FFFFFF; float: left; width: 100%; padding: 8px; }
 .title
 {
@@ -29,6 +35,7 @@ a { color: #7a5a00; }
 .price { font-weight: bold; color: #2F2827; font-size: 1.1em; }
 .page-heading { font: normal 179% 'century gothic', arial, sans-serif; color: #43423F; margin: 0 0 15px 0; padding: 15px 0 5px 0; }
 
+/* ---------- forms (from Confetti login/register/contact pages) ---------- */
 .form_settings { margin: 15px 0 0 0; }
 .form_settings p { padding: 0; }
 .form_settings span { float: left; width: 180px; text-align: left; }
@@ -39,13 +46,14 @@ a { color: #7a5a00; }
 .msg-error { color: #b00020; font-weight: bold; }
 .msg-ok { color: #2e7d32; font-weight: bold; }
 
+/* ---------- cart (from professor's cart code) ---------- */
 table.cart { background: white; width: 100%; border-collapse: collapse; }
 .cart td { border: solid 2px lightsalmon; padding: 6px; vertical-align: middle; }
 .cart th { background: black; color: lightsalmon; padding: 6px; }
 .cart .right { text-align: right; }
 .cart .qty { display: flex; align-items: center; gap: 8px; }
 
-
+/* ---------- add-to-cart popup (from professor's AJAX code) ---------- */
 .modal-look
 {
   position: fixed;
@@ -67,7 +75,51 @@ table.cart { background: white; width: 100%; border-collapse: collapse; }
   padding: 10px;
   text-align: center;
   display: none;
+}
 
+/* ============================================================
+   LIGHT NEUTRAL THEME + SCRIPT TITLE
+   ============================================================ */
+body { background: #fdfaf7; }
+
+#title
+{
+  font-family: "Apple Chancery", "Great Vibes", cursive;
+  text-transform: none;
+  font-size: 3em;
+  font-weight: normal;
+  letter-spacing: 1px;
+  color: #a67c6d;            /* soft rose-taupe */
+  line-height: 1.1;
+}
+#nav
+{
+  background: #f5ede6 !important;   /* warm nude */
+  color: #6e5045 !important;
+  border-bottom: solid 5px #e6d5c3;
+  box-shadow: 0 4px 12px rgba(166,124,109,0.12);
+}
+.welcome { color: #9a7b6f; }
+.button { background-color: #cfb3a4; color: #fff !important; border-radius: 20px; }
+.button:hover { background-color: #f3e7df; color: #8a5f52 !important; }
+a { color: #9c6b5e; }
+
+.title { background-color: #f1e6dd; color: #6e5045; }
+.product { border-color: #eadbcf; }
+.price { color: #6e5045; }
+.cart th { background: #f1e6dd; color: #6e5045; }
+.cart td { border-color: #eadbcf; }
+.cart td[style*="background:black"] { background: #f1e6dd !important; color: #6e5045 !important; }
+
+/* About page */
+.about-hero { background: #f3ebe4 !important; }
+.about-hero h1 { font-family: "Apple Chancery", "Great Vibes", cursive !important; color: #a67c6d !important; }
+.about-hero p { color: #7a6058 !important; }
+.about-hero:after { border-top-color: #f3ebe4 !important; }
+.about-body .signature, .member .role, .ceo-letter .sig-name { color: #a67c6d !important; }
+.member img { border-color: #cfb3a4 !important; }
+.ceo-letter { border-left-color: #cfb3a4 !important; }
+
+/* keep real photos the same size and shape */
 .product img { width: 200px; height: 200px; object-fit: cover; border-radius: 6px; }
 .cart img[src$=".jpg"] { width: 60px; height: 60px; object-fit: cover; }
-}
