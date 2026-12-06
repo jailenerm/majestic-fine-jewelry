@@ -1,0 +1,77 @@
+/* ============================================================
+   Majestic Fine Jewelry - styles added on top of the Confetti template
+   ============================================================ */
+
+/* Gold accent instead of Confetti's orange */
+#nav { border-bottom: solid 8px #c9a227; height: auto; min-height: 110px; }
+#title { color: #e8d48b; letter-spacing: 2px; }
+.button { background-color: #b8860b; color: #fff !important; }
+.button:hover { background-color: #f3e3a9; color: #7a5a00 !important; }
+a { color: #7a5a00; }
+
+.welcome { text-align: center; color: #e8d48b; font-size: 13px; padding-top: 4px; }
+
+#content { text-align: left; width: 650px; max-width: 95%; padding: 0; }
+
+/* ---------- product listing (from Confetti products page) ---------- */
+.product { border: solid #c9a227 1px; background: #FFFFFF; float: left; width: 100%; padding: 8px; }
+.title
+{
+  color: white;
+  background-color: #2F2827;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: small;
+  padding: .2em;
+  margin-left: .5em;
+  margin-bottom: .1em;
+  float: right;
+  width: 30%;
+  font-weight: bold;
+  font-variant: small-caps;
+  text-align: right;
+}
+.left { float: left; width: auto; margin-right: 10px; }
+.price { font-weight: bold; color: #2F2827; font-size: 1.1em; }
+.page-heading { font: normal 179% 'century gothic', arial, sans-serif; color: #43423F; margin: 0 0 15px 0; padding: 15px 0 5px 0; }
+
+/* ---------- forms (from Confetti login/register/contact pages) ---------- */
+.form_settings { margin: 15px 0 0 0; }
+.form_settings p { padding: 0; }
+.form_settings span { float: left; width: 180px; text-align: left; }
+.form_settings input, .form_settings textarea
+{ padding: 5px; width: 299px; font: 100% arial; border: 1px solid #E5E5DB; background: #FFF; color: #47433F; }
+.form_settings .submit
+{ font: 100% arial; border: 2px; width: 99px; height: 33px; padding: 2px 0 3px 0; cursor: pointer; background: #3B3B3B; color: #FFF; }
+.msg-error { color: #b00020; font-weight: bold; }
+.msg-ok { color: #2e7d32; font-weight: bold; }
+
+/* ---------- cart (from professor's cart code) ---------- */
+table.cart { background: white; width: 100%; border-collapse: collapse; }
+.cart td { border: solid 2px lightsalmon; padding: 6px; vertical-align: middle; }
+.cart th { background: black; color: lightsalmon; padding: 6px; }
+.cart .right { text-align: right; }
+.cart .qty { display: flex; align-items: center; gap: 8px; }
+
+/* ---------- add-to-cart popup (from professor's AJAX code) ---------- */
+.modal-look
+{
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.5);
+  top: 0;
+  left: 0;
+  display: none;
+  z-index: 10;
+}
+#modal-content
+{
+  width: 220px;
+  margin: auto;
+  margin-top: 37vh;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  display: none;
+}

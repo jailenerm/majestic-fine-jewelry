@@ -1,0 +1,14 @@
+<h1 class="page-heading">REGISTRATION</h1>
+<% if (error && error.length) { %><p class="msg-error"><%= error %></p><% } %>
+<form action="/register" method="post">
+  <div class="form_settings">
+    <p><span>First Name:</span><input class="contact" type="text" name="first" value="" required /></p>
+    <p><span>Last Name:</span><input class="contact" type="text" name="last" value="" required /></p>
+    <p><span>Enter Userid:</span><input class="contact" type="text" name="userid" value="" required /></p>
+    <p><span>Enter Password:</span><input class="contact" type="password" name="password" value="" required /></p>
+    <p><span>Confirm Password:</span><input class="contact" type="password" name="confirm" value="" required /></p>
+    <p style="padding-top: 15px"><span>&nbsp;</span><input class="submit" type="submit" value="Register" />
+      <br><span>&nbsp;</span>Already registered? <a href="/login">Login here</a>
+    </p>
+  </div>
+</form>

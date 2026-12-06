@@ -1,0 +1,12 @@
+<center>
+  <img src="/images/<%= item.image %>" style="width:400px;max-width:100%" alt="<%= item.name %>" />
+</center>
+<h2><%= item.name %></h2>
+<p>
+  <%= item.description %><br />
+  <span class="price">$<%= item.price.toFixed(2) %></span>
+  <span style="float:right;text-align:left;padding:.5em;">
+    <a href="#" onclick="addItem('<%= item.code %>','<%= item.name %>');return false;">Add to Cart</a>&nbsp;&nbsp;<a href="/cart">Goto Cart</a>
+  </span>
+</p>
+<p style="clear:both"><a href="/products">&laquo; Back to all products</a></p>

@@ -1,0 +1,20 @@
+{
+  "name": "majestic-fine-jewelry",
+  "version": "1.0.0",
+  "description": "CIS485 Project - Node.js / EJS / MongoDB jewelry portal with web-cart (Jailene Rodriguez)",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "author": "Jailene Rodriguez",
+  "dependencies": {
+    "bcryptjs": "2.4.3",
+    "connect-flash": "0.1.1",
+    "cookie-parser": "1.4.5",
+    "ejs": "2.6.1",
+    "express": "4.17.1",
+    "express-ejs-layouts": "2.5.0",
+    "express-session": "1.17.2",
+    "mongoose": "5.13.11"
+  }
+}

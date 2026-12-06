@@ -1,0 +1,36 @@
+[{
+  "code": "J101",
+  "name": "ROSE GOLD INFINITY NECKLACE",
+  "description": "A delicate 18-inch rose gold chain with a polished infinity pendant, a timeless symbol of love that never ends.",
+  "price": 89.99,
+  "quantity": 10,
+  "image": "necklace.png"
+},{
+  "code": "J102",
+  "name": "STERLING SILVER HOOP EARRINGS",
+  "description": "Classic medium hoops crafted from solid 925 sterling silver with a lightweight design that is comfortable all day.",
+  "price": 49.50,
+  "quantity": 10,
+  "image": "hoops.png"
+},{
+  "code": "J103",
+  "name": "EMERALD HALO RING",
+  "description": "A vivid green emerald center stone surrounded by a sparkling halo of cubic zirconia on a 14k gold band.",
+  "price": 249.00,
+  "quantity": 10,
+  "image": "ring.png"
+},{
+  "code": "J104",
+  "name": "FRESHWATER PEARL BRACELET",
+  "description": "Hand-strung freshwater pearls with a gold-tone clasp, an elegant piece for weddings, brunch, or the office.",
+  "price": 74.25,
+  "quantity": 10,
+  "image": "bracelet.png"
+},{
+  "code": "J105",
+  "name": "DIAMOND STUD EARRINGS",
+  "description": "Brilliant round-cut lab-grown diamonds set in white gold four-prong settings, perfect for everyday sparkle.",
+  "price": 399.99,
+  "quantity": 10,
+  "image": "studs.png"
+}]
