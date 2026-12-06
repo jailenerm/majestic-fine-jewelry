@@ -1,3 +1,7 @@
+CIS485 PROJECT - MAJESTIC FINE JEWELRY
+Student: Jailene Rodriguez
+Node.js / Express / EJS / MongoDB portal with web-cart
+
 HOW TO RUN
 1. Make sure MongoDB is running on this computer (mongodb://127.0.0.1:27017).
 2. Open a terminal in this folder and run:   node main.js

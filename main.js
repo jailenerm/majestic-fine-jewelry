@@ -23,7 +23,6 @@ db.once("open", () =>
 	loadCatalog();
 });
 
-
 var loginSchema = new mongoose.Schema(
 {
 	first: String,
@@ -50,13 +49,12 @@ var cartSchema = new mongoose.Schema(
 	image: String
 });
 
-
+// Third argument = exact collection name: login, catalog, cart
 var LoginModel = mongoose.model("login", loginSchema, "login");
 var Catalog = mongoose.model("catalog", catalogSchema, "catalog");
 var Cart = mongoose.model("cart", cartSchema, "cart");
 
 const login = new Login(LoginModel);
-
 
 function loadCatalog()
 {
@@ -72,7 +70,6 @@ function loadCatalog()
 	});
 }
 
-
 app.use(layouts);
 app.set("view engine", "ejs");
 app.use(express.static("public"));
@@ -86,7 +83,7 @@ app.use(
 		secret: "Th1s1&AS3cr3t",
 		resave: false,
 		saveUninitialized: true,
-		cookie: { secure: false, expires: 360000 } 
+		cookie: { secure: false, expires: 360000 }   
 	})
 );
 app.use(cookieParser());
@@ -106,10 +103,9 @@ app.use((req, res, next) =>
 {
 	if (openPages.includes(req.path)) return next();
 	if (req.session.userid) return next();
-	if (req.method == "POST") return res.status(401).send("Please log in");  // AJAX requests
+	if (req.method == "POST") return res.status(401).send("Please log in"); 
 	res.redirect("/login");
 });
-
 
 function esc(text)
 {
@@ -229,7 +225,7 @@ app.get("/products", (req, res) =>
 				<p style="clear:both"></p>`;
 			}
 		}
-		res.render("products.ejs", { catalog: catdata });
+		res.render("products.ejs", { catalog: catdata }); 
 	});
 });
 
@@ -310,7 +306,6 @@ app.post("/change", async (req, res) =>
 	}
 	catch (err) { handleError(res, err); }
 });
-
 app.get("/delete", async (req, res) =>
 {
 	try
