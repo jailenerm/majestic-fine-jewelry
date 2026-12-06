@@ -1,6 +1,4 @@
-// =====================================================================
-// Login class - the ONLY code that reads or writes the login collection
-// =====================================================================
+
 const bcrypt = require("bcryptjs");
 
 class Login
@@ -11,8 +9,6 @@ class Login
 		this.LoginModel = LoginModel;
 	}
 
-	// Adds a new user. Returns false if the userid is already taken (no duplicates).
-	// The password is hashed with bcrypt before it is stored.
 	async addUser(userid, passwd, first = "", last = "")
 	{
 		if (await this.findUser(userid)) return false;
@@ -28,7 +24,6 @@ class Login
 		return true;
 	}
 
-	// Returns the full user document (or null if not found)
 	async getUser(userid)
 	{
 		return await this.LoginModel.findOne({ userid: userid }).exec();
@@ -41,7 +36,6 @@ class Login
 		return user != null;
 	}
 
-	// Returns the user document if userid + password are correct, otherwise null
 	async validate(userid, passwd)
 	{
 		const user = await this.getUser(userid);
