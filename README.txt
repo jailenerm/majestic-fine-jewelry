@@ -1,10 +1,11 @@
 Magestic Fine Jewelry
 
 HOW TO RUN
-1. Make sure MongoDB is running on this computer (mongodb://127.0.0.1:27017).
-2. Open a terminal in this folder and run:   node main.js
-3. Open http://localhost:3000 in a browser.
-4. Click Register, create an account, then log in.
+1. Make sure MongoDB is running on computer (mongodb://127.0.0.1:27017).
+3. Open a terminal in this folder and run:  brew services start mongodb-community
+4. Then run:   node main.js
+5. Open http://localhost:3000 in a browser.
+6. Click Register, create an account, then log in.
 
 The node_modules folder is included, so no "npm install" is needed.
 
