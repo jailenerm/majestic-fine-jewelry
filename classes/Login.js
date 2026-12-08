@@ -3,7 +3,6 @@ const bcrypt = require("bcryptjs");
 
 class Login
 {
-	// LoginModel = the mongoose model for the login collection
 	constructor(LoginModel)
 	{
 		this.LoginModel = LoginModel;

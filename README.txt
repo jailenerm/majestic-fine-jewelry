@@ -1,6 +1,4 @@
-CIS485 PROJECT - MAJESTIC FINE JEWELRY
-Student: Jailene Rodriguez
-Node.js / Express / EJS / MongoDB portal with web-cart
+Magestic Fine Jewelry
 
 HOW TO RUN
 1. Make sure MongoDB is running on this computer (mongodb://127.0.0.1:27017).
